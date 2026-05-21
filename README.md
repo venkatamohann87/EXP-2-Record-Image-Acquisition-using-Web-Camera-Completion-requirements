@@ -105,20 +105,24 @@ cap.release()
 
 ### i) Write the frame as JPG image
 Captured image is saved as `captured_image.jpg`
+<img width="465" height="358" alt="image" src="https://github.com/user-attachments/assets/3320a67d-1c88-400a-b7de-6f1fb977c722" />
 
 
 ### ii) Display the video
 Live webcam video is displayed
 
 
+<img width="489" height="366" alt="image" src="https://github.com/user-attachments/assets/b822ae9d-cbe6-4606-b08f-2db517b3b28f" />
 
 ### iii) Display the video by resizing the window
 Video is shown in resized resolution (640 × 480)
 
+<img width="309" height="385" alt="image" src="https://github.com/user-attachments/assets/1ab78fc9-ab1a-4fe1-85b9-450f2e2151b2" />
 
 ### iv) Rotate and display the video
 Video is displayed after rotation (90° clockwise)
 
+<img width="326" height="383" alt="image" src="https://github.com/user-attachments/assets/e1c33ae1-dfa4-4d0e-b216-14d0075528a8" />
 
 
 
